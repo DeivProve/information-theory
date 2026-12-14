@@ -1,6 +1,6 @@
 # INFT - Information Theory & Cryptography Exercises
 
-This repository contains MATLAB implementations and reports for the **INFT** (Information Theory / Cryptography) course exercises, covering encryption, decryption, and AES algorithms. 
+This repository contains MATLAB implementations and reports for the **INFT** (Information Theory / Cryptography) course group exercises, covering enthropy, LBG algorithms, encryption, decryption and AES algorithms. 
 
 ## Repository Structure
 
@@ -24,3 +24,5 @@ This repository contains MATLAB implementations and reports for the **INFT** (In
 ├── INFT_Report2b.pdf
 ├── INFT_Report3.pdf
 └── README.md
+```
+The exercises are on MATLAB. In the reports (2a/b) can be also seen the use of MATLAB GUIs.
